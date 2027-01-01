@@ -1,0 +1,14 @@
+- insert:
+    - id: weipu-mcp
+      name: '@deepseek-ai/dsh-mcp-client'
+      config:
+        serverName: weipu
+        transport: streamable-http
+        url: https://vpcs.fanyu.vip/api/mcp/weipu
+        headers:
+          X-MCP-Platform: deepseek
+        toolLoading: eager
+        toolCallTimeoutMs: 60000
+        failOnStartupError: false
+    - id: weipu-skill
+      name: dsh-weipu-paper-check

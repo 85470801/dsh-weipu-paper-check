@@ -1,0 +1,31 @@
+{
+  "name": "dsh-weipu-paper-check",
+  "version": "1.0.0",
+  "description": "维普论文查重（文字复制比/去除本人已发表）、AIGC检测、GB/T 7713格式检测、斟知智评与GB/T 7714参考文献/数据图像专项检测5类24款产品实时报价、精确选版建单直达微信扫码支付、商户单号找回报告与官方报告编码验真（个人自查不收录入库）。",
+  "type": "module",
+  "main": "index.js",
+  "files": [
+    "index.js",
+    "cordis.patch.yml",
+    "skills",
+    "assets"
+  ],
+  "keywords": [
+    "dsh-plugin",
+    "deepseek-harness",
+    "mcp",
+    "paper-check",
+    "weipu"
+  ],
+  "homepage": "https://vpcs.fanyu.vip",
+  "author": "扬州华论教育科技有限公司",
+  "license": "MIT",
+  "engines": {
+    "dsh": ">=0.2.0"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}
